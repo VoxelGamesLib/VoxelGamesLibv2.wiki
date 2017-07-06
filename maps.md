@@ -1,0 +1,2 @@
+There is not much here yet, but in the future this will hold general information on what maps are in VGL and how you can wrok with them.
+be sure to check out [How to create a map](maps-create) and [How to submit a map to the public repo](maps-submit)
